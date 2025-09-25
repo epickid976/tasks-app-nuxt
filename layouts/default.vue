@@ -3,9 +3,23 @@
 </script>
 
 <template>
-  $END$
+  <div>
+    <AppNavBar />
+    <main class="container">
+      <slot />
+    </main>
+  </div>
 </template>
 
-<style scoped>
+<style>
+@import "tailwindcss";
 
+.error {
+  color: red;
+}
+
+.button-container {
+  display: flex;
+  justify-content: end;
+}
 </style>
